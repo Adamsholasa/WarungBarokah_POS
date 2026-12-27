@@ -1,0 +1,7 @@
+# Salin file ini menjadi `local.properties` pada root proyek (jangan di-commit ke Git).
+# Sesuaikan `sdk.dir` dengan lokasi Android SDK di komputer Anda.
+# Isi kredensial dari Dashboard Supabase -> Project Settings -> API.
+
+sdk.dir=C\:\\Users\\NAMA_ANDA\\AppData\\Local\\Android\\Sdk
+SUPABASE_URL=https://your-project-ref.supabase.co
+SUPABASE_ANON_KEY=your-supabase-anon-key-here
